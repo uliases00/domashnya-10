@@ -26,7 +26,7 @@
 10. **Конец**
 
 ### Блок-схема
-![Блок-схема алгоритма](domashnaya-10.jpg) 
+![Блок-схема алгоритма](laboratornaya-10.png) 
 
  [[Вставьте ссылку на изображение вашей блок-схемы, созданной в draw.io^](https://github.com/uliases00/domashnya-10/blob/master/laboratornaya-10.png)]
 
